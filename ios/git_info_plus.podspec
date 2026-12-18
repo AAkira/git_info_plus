@@ -4,7 +4,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'git_info_plus'
-  s.version          = '0.1.0'
+  s.version          = '0.1.1'
   s.summary          = 'Get git information from within the Flutter application'
   s.description      = <<-DESC
 Get git information from within the Flutter application

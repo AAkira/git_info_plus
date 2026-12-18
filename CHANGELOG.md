@@ -1,3 +1,8 @@
+## 0.1.1
+
+* No code changes from 0.1.0.
+  - Align the master branch and the git tag with the published package.
+
 ## 0.1.0
 
 * Update flutter version.
